@@ -1,0 +1,90 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="about-page">
+    <div class="about-hero">
+        <h1>About Pro-choice & venchoice</h1>
+        <p>Bridging ancient wisdom with modern wellness</p>
+    </div>
+
+    <div class="about-content">
+        <div class="about-section">
+            <h2>Our Story</h2>
+            <p>Pro-choice & venchoice was founded with a simple mission: to bring the healing power of nature to modern life. We believe that the ancient wisdom of herbalism, passed down through generations, holds the key to maintaining health and wellness in our fast-paced world.</p>
+            <p>Our journey began with a deep respect for traditional herbal practices and a commitment to making these natural remedies accessible to everyone. We source only the finest organic herbs, carefully selected for their potency and purity.</p>
+        </div>
+
+        <div class="about-section">
+            <h2>Our Mission</h2>
+            <p>We are dedicated to providing high-quality, organic herbal products that support your health and well-being. Our mission is to:</p>
+            <ul>
+                <li>Source the finest organic herbs from sustainable farms</li>
+                <li>Preserve traditional herbal knowledge while embracing modern quality standards</li>
+                <li>Make natural wellness accessible to everyone</li>
+                <li>Educate our community about the benefits of herbal remedies</li>
+                <li>Train individuals in herbalism and natural wellness practices</li>
+            </ul>
+        </div>
+
+        <div class="about-section">
+            <h2>Training & Education</h2>
+            <p>At Pro-choice & venchoice, we believe that knowledge should be shared. We offer comprehensive training programs for those who want to learn the art and science of herbalism.</p>
+            <p>Our training covers:</p>
+            <ul>
+                <li>Identification and harvesting of medicinal herbs</li>
+                <li>Preparation of herbal remedies including tinctures, teas, salves, and capsules</li>
+                <li>Understanding the therapeutic properties of different herbs</li>
+                <li>Traditional healing techniques and modern research</li>
+                <li>Building your own herbal practice or business</li>
+            </ul>
+            <p>Whether you're a beginner looking to start your herbal journey or a healthcare professional seeking to expand your knowledge, our expert trainers will guide you every step of the way.</p>
+        </div>
+
+        <div class="about-section">
+            <h2>Our Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <i class="bi bi-tree"></i>
+                    <h3>Sustainability</h3>
+                    <p>We partner with organic farms that practice regenerative agriculture, ensuring purity and environmental responsibility.</p>
+                </div>
+                <div class="value-card">
+                    <i class="bi bi-heart"></i>
+                    <h3>Quality</h3>
+                    <p>Every product undergoes rigorous testing to ensure it meets our high standards for purity and potency.</p>
+                </div>
+                <div class="value-card">
+                    <i class="bi bi-people"></i>
+                    <h3>Community</h3>
+                    <p>We believe in building a community of wellness enthusiasts who share our passion for natural health.</p>
+                </div>
+                <div class="value-card">
+                    <i class="bi bi-book"></i>
+                    <h3>Education</h3>
+                    <p>We're committed to sharing knowledge about herbal remedies and their benefits for modern life.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <h2>Why Choose Us?</h2>
+            <p>When you choose Pro-choice & venchoice, you're choosing:</p>
+            <ul>
+                <li><strong>100% Organic:</strong> All our herbs are certified organic and free from pesticides and chemicals</li>
+                <li><strong>Ethically Sourced:</strong> We work directly with farmers who practice sustainable agriculture</li>
+                <li><strong>Traditional Wisdom:</strong> Our formulations are based on centuries of herbal knowledge</li>
+                <li><strong>Modern Standards:</strong> We combine traditional wisdom with modern quality control</li>
+                <li><strong>Customer Focus:</strong> Your health and satisfaction are our top priorities</li>
+            </ul>
+        </div>
+
+        <div class="about-cta">
+            <h2>Ready to Start Your Wellness Journey?</h2>
+            <p>Explore our collection of premium organic herbs and discover the power of natural wellness.</p>
+            <a href="{{ url_for('main.products') }}" class="btn">Shop Now</a>
+        </div>
+    </div>
+</section>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
+{% endblock %}
